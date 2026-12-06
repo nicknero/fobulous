@@ -1,0 +1,19 @@
+[
+  {
+    "version": "1.0",
+    "date": "2026-12-06",
+    "title": "First release",
+    "notes": [
+      "Keep your loyalty, gym and membership barcodes on a 3D wheel. Drag to turn it, flick to spin it, and it settles with one card facing you.",
+      "**Add a card** by scanning it with the camera, picking a screenshot, or typing the number.",
+      "Kroger, Target, Wegmans and AMC cards get the store's logo automatically, and Crunch Fitness gets its colors. Logos are built in, so nothing is looked up online.",
+      "Give any card a logo with **Use my own picture**: save the logo from a website to your phone, then pick it. Your pictures are included in backups.",
+      "Tap a card and it zooms up out of the wheel in 3D, then the barcode fades in at full brightness with the screen kept on. **Copy number**, **Edit** and **Add to home screen** are one tap away.",
+      "Flick the card up when you're done and it flies back onto the wheel. The wheel remembers which card you were on.",
+      "Sort by most used, A to Z or recently used, and pin favorites to the top with the star.",
+      "Long-press the app icon for your most used cards.",
+      "**Delete** moves a card to **Recently deleted** for 90 days, with **Undo**.",
+      "**Back up and restore** saves your cards to a file you control. Fobulous has no internet access."
+    ]
+  }
+]
